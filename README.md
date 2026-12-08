@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @paulbuchwald Junior Network Engineer
-- 👀 I’m interested in Programming, Automatization, Networking
-- 🌱 I’m currently learning GoLang, 
+- 👀 I’m interested in Programming, Automatization, Networks
+- 🌱 I’m currently learning How To Handle Life, 
 - 📫 How to reach me via Email - Paul.Buchwald@hnee.de
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: I'm a coach for a junior volleyball Team
